@@ -27,5 +27,23 @@ API RESTful desarrollada en **Java 17** y **Spring Boot** para gestionar un sist
 
 1. Clona el repositorio:
    ```bash
-   git clone [https://github.com/TU_USUARIO/voting-system.git](https://github.com/TU_USUARIO/voting-system.git)
+   git clone https://github.com/JeisonOlaya/voting-system.git
    cd voting-system
+2. Configura las credenciales de PostgreSQL
+   ```bash
+   spring.datasource.url=jdbc:postgresql://localhost:5432/voting_db
+   spring.datasource.username=postgres
+   spring.datasource.password=TU_CONTRASEÑA
+3. Ejecuta la aplicación desde la consola o tu IDE:
+   ```bash
+   ./mvnw spring-boot:run
+4. Accede a la documentación interactiva (Swagger):
+   ```bash
+   http://localhost:8080/swagger-ui.html
+## Autenticación (JWT)
+
+1. Endpoint: POST /auth/login
+   ```bash
+   {
+   "email": "maria.gomez@test.com"
+   }
